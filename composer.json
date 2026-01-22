@@ -1,0 +1,41 @@
+{
+    "name": "phprise/http-client",
+    "description": "Atomic repository for Client of HTTP Connector based on The OTAKU Manifesto.",
+    "type": "project",
+    "require": {
+        "php": "^8.4",
+        "phprise/http-value-object": "^1.0",
+        "psr/http-message": "^2.0",
+        "psr/http-client": "^1.0",
+        "php-http/httplug": "^2.4",
+        "php-http/promise": "^1.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5",
+        "vimeo/psalm": "^6.14",
+        "guzzlehttp/psr7": "^2.8"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Phprise\\Http\\Client\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Phprise\\Http\\Client\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Esdras Schonevald",
+            "email": "esdras.schonevald@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "scripts": {
+        "post-create-project-cmd": [
+            "php bin/setup.php"
+        ]
+    }
+}
