@@ -1,7 +1,7 @@
 {
     "name": "phprise/http-client",
     "description": "Atomic repository for Client of HTTP Connector based on The OTAKU Manifesto.",
-    "type": "project",
+    "type": "library",
     "require": {
         "php": "^8.4",
         "phprise/http-value-object": "^1.0",
